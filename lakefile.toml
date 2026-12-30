@@ -1,0 +1,41 @@
+name = "gauss_curvature_support_flow"
+version = "0.1.0"
+defaultTargets = ["GaussFlow"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "unified_even_lp_minkowski"
+git = "https://github.com/mohammadivaki/unified-even-lp-minkowski.git"
+rev = "296a144d1abbf5ed486b035048927ce6ebc23e71"
+
+[[lean_lib]]
+name = "GaussFlow"
+
+[[lean_lib]]
+name = "GaussVendor"
+srcDir = "Vendor"
+leanOptions = { maxSynthPendingDepth = 3 }
+
+[[lean_lib]]
+name = "GaussTau"
+srcDir = "Vendor"
+leanOptions = { autoImplicit = true, relaxedAutoImplicit = true }
+
+[[lean_lib]]
+name = "GaussPaper"
+srcDir = "Vendor"
+leanOptions = { maxSynthPendingDepth = 3 }
+
+[[lean_lib]]
+name = "Papers"
+srcDir = "Vendor"
+leanOptions = { maxSynthPendingDepth = 3 }
+
+[[lean_lib]]
+name = "LpStability"
+srcDir = "Vendor"
+leanOptions = { maxSynthPendingDepth = 3 }
