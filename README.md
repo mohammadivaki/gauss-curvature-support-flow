@@ -22,6 +22,9 @@ Lean 4 (`v4.37.0`) formalization of *Deforming a hypersurface by Gauss curvature
 
 ## Source Correspondence
 
+<details>
+<summary>Statements and proofs</summary>
+
 - **§1.** The [change of variables in the remark on p. 2135](GaussFlow/AndrewsCorrespondenceSphere.lean) relates the two planar equations. For convergence of the whole family, we apply the analytic gradient argument of [Andrews](https://math.jhu.edu/~js/Math745/andrews.pdf) to the support function. The [reduction](GaussFlow/Reduction.lean) uses the initial value and derivative of the support function.
 - **§2.** [Theorem 2.1](GaussFlow/PolarRadii.lean) uses the first and second fundamental forms of the radial graph. [Lemma 2.3](GaussFlow/DualFlow.lean) gives (1.5) by polarity.
 - **§3.** [Lemma 3.1](GaussFlow/EntropyPoint.lean), [entropy points](GaussFlow/EntropyBasic.lean) and [curvature images](GaussFlow/EntropyImage.lean). A [planar example](GaussFlow/BoundaryPoint.lean) illustrates Remark 3.4.
@@ -35,6 +38,8 @@ Lean 4 (`v4.37.0`) formalization of *Deforming a hypersurface by Gauss curvature
   - The linearized stability step cited in [34, Proposition 9.2.4] is proved for this flow using a [spectral estimate](GaussFlow/Linearized.lean) after projection onto the space of ellipsoids.
 - **§9.** [Lemma 9.1](GaussFlow/PlanarMaterial.lean), [Lemma 9.2](GaussFlow/PlanarMotion.lean) and [Corollary 9.3](GaussFlow/PlanarCurvature.lean).
 - **§10.** [Theorem 10.1](GaussFlow/Lutwak.lean), [Theorems 10.2 and 10.4 and Lemma 10.3](GaussFlow/CapTheorems.lean).
+
+</details>
 
 ## Formalization Notes
 
