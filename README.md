@@ -19,7 +19,7 @@ Lean 4 (`v4.37.0`) formalization of *Deforming a hypersurface by Gauss curvature
 
 [GaussFlow.lean](GaussFlow.lean) imports the project. In the paper $n$ denotes the ambient dimension. In Lean `Ambient n` has dimension $n+1$.
 
-- **Planar flows** · [Theorems A1–A3](GaussFlow/PlanarLimits.lean) use the curvature image in §8.1 and the estimates in §9. For $p=1$, Theorem 1.2 uses $\mathcal A_1^\varphi$ and uniqueness in the even class. As explained on p. 2136, the paper proves subsequential convergence in A2 for $p<1$ and in A3. [The whole-family conclusions](GaussFlow/AndrewsTheorems.lean) on p. 2135 use the same subsequence and [an analytic gradient inequality](GaussFlow/Shooting.lean) for the planar equation.
+- **Planar flows** · [Theorems A1–A3](GaussFlow/PlanarLimits.lean) use the curvature image in §8.1 and the estimates in §9. For $p=1$, Theorem 1.2 uses $\mathcal A_1^\varphi$ and uniqueness in the even class. As explained on p. 2136, the paper proves subsequential convergence in A2 for $p\lt 1$ and in A3. [The whole-family conclusions](GaussFlow/AndrewsTheorems.lean) on p. 2135 use the same subsequence and [an analytic gradient inequality](GaussFlow/Shooting.lean) for the planar equation.
 - **Critical exponent** · [Theorems 1.1 and 1.3 and the endpoint in A1](GaussFlow/CriticalTheorems.lean) use [John’s lemma](GaussFlow/John.lean) and [Blaschke selection](GaussFlow/CriticalPosition.lean). [The critical equation](GaussFlow/Classification.lean) shows that the first limit is an ellipsoid. Near equality in the Blaschke–Santaló inequality yields the [smooth subsequence on p. 2157](GaussFlow/PinchingLimit.lean). [Linearization about ellipsoids](GaussFlow/NormalStability.lean) yields convergence of the whole family. [Polarity](GaussFlow/ContractNormal.lean) yields Theorem 1.3. The [alternative proofs](GaussFlow/DirectCritical.lean) use the [first subsequence directly](GaussFlow/RoundSmooth.lean).
 
 ## Source Correspondence
@@ -47,7 +47,7 @@ Lean 4 (`v4.37.0`) formalization of *Deforming a hypersurface by Gauss curvature
 
 ### 1. Definition 3.3, p. 2141
 
-In the weighted case the range is $-n\le p\le -n+1$. The point in the denominator is $e_p^\varphi$. The same superscript is missing in the weighted power integral in Definition 3.8.
+In the weighted case the range is $-n\leq p\leq -n+1$. The point in the denominator is $e_p^\varphi$. The same superscript is missing in the weighted power integral in Definition 3.8.
 
 ### 2. After (3.2), p. 2142
 
@@ -55,7 +55,13 @@ For $p=1$ the curvature function of $\Lambda_1^\varphi K$ is $c/\varphi$. The cu
 
 ### 3. Definition 3.8 and Lemma 5.3, pp. 2142 and 2147
 
-For $p=0$ the weighted functional is invariant under dilations provided $\int_{\mathbb S^{n-1}}\varphi^{-1}\thinspace d\sigma=n\omega_n$. [Normalizing the weight](GaussFlow/Logarithmic.lean) changes only the time scale of the flow.
+For $p=0$ the weighted functional is invariant under dilations provided
+
+$$
+\int_{\mathbb S^{n-1}}\varphi^{-1}\thinspace d\sigma=n\omega_n.
+$$
+
+[Normalizing the weight](GaussFlow/Logarithmic.lean) changes only the time scale of the flow.
 
 ### 4. Lemma 5.3, pp. 2147–2148
 
@@ -63,7 +69,7 @@ The centering assumption is missing from the assertions on the monotonicity of $
 
 ### 5. Equation (5.1), p. 2148
 
-For $p>1$ the last inequality is reversed. The increasing quantity in Lemma 5.3 is $\log\mathcal B_p/(1-p)$.
+For $p\gt 1$ the last inequality is reversed. The increasing quantity in Lemma 5.3 is $\log\mathcal B_p/(1-p)$.
 
 ### 6. Theorem 7.3, p. 2151
 
@@ -71,11 +77,21 @@ The functionals $\mathcal{A}_p$ and $\mathcal{A}_p^{\varphi}$ are real-valued (c
 
 ### 7. Theorem 7.6 and Lemma 7.7, p. 2153
 
-In both mixed-volume displays in the proof of Theorem 7.6, include the common factor $n$ in $\int h_P\thinspace dS_K=nV_1(K,P)$. In the proof of Lemma 7.7, the product $V(K_t)\int h_{K_t}^{-n}\thinspace d\sigma$ is $\mathcal A_{-n}(K_t)$ by Definition 3.8.
+In both mixed-volume displays in the proof of Theorem 7.6, include the common factor $n$ as in
+
+$$
+\int h_P\thinspace dS_K=nV_1(K,P).
+$$
+
+In the proof of Lemma 7.7, the product $V(K_t)\int h_{K_t}^{-n}\thinspace d\sigma$ is $\mathcal A_{-n}(K_t)$ by Definition 3.8.
 
 ### 8. Equation (8.2), p. 2156
 
-With $c$ as in the stationary equation below (8.2), the [limit](GaussFlow/Normalization.lean) is $n\omega_n/c$. The numerator in the next formula for $c$ is $n\omega_n$, since $\int h_L\thinspace dS_L=nV(L)$.
+With $c$ as in the stationary equation below (8.2), the [limit](GaussFlow/Normalization.lean) is $n\omega_n/c$. The numerator in the next formula for $c$ is $n\omega_n$, since
+
+$$
+\int h_L\thinspace dS_L=nV(L).
+$$
 
 ### 9. Theorem 10.4, p. 2163
 
