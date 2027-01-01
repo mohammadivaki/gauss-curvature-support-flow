@@ -51,7 +51,7 @@ Lean 4 (`v4.37.0`) formalization of *Deforming a hypersurface by Gauss curvature
 6. **Theorem 7.3, p. 2151.** The functionals $\mathcal{A}_p$ and $\mathcal{A}_p^{\varphi}$ are real-valued (codomain $\mathbb R$, rather than $\mathbb R^n$ as in Theorem 7.1).
 7. **Theorem 7.6 and Lemma 7.7, p. 2153.** In both mixed-volume displays in the proof of Theorem 7.6, include the common factor $n$ in $\int h_P\thinspace dS_K=nV_1(K,P)$. In the proof of Lemma 7.7, the product $V(K_t)\int h_{K_t}^{-n}\thinspace d\sigma$ is $\mathcal A_{-n}(K_t)$ by Definition 3.8.
 8. **Equation (8.2), p. 2156.** With $c$ as in the stationary equation below (8.2), the [limit](GaussFlow/Normalization.lean) is $n\omega_n/c$. The numerator in the next formula for $c$ is $n\omega_n$, since $\int h_L\thinspace dS_L=nV(L)$.
-9. **Theorem 10.4, p. 2163.** In Schneider’s inequality the first term is $(w/2)^2-1$ in place of $(w/2)^{1/2}-1$. The full-disk integrals over $[0,\pi/2]$ need a factor of $2$. The [circular cap estimate](GaussFlow/CapStability.lean) gives the exponent $1/3$ in the theorem.
+9. **Theorem 10.4, p. 2163.** In [Lean](GaussFlow/CapStability.lean#L40) we follow the proof in the paper with two typographical corrections. In [Schneider’s inequality](GaussFlow/CapSchneider.lean#L48), the first term should be $(w/2)^2-1$ in place of $(w/2)^{1/2}-1$. The integrals over $[0,\pi/2]$ for the areas of the full disks are missing a factor of $2$.
 
 ## Build and Verification
 
