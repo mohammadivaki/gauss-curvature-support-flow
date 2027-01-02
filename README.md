@@ -87,7 +87,7 @@ In the proof of Lemma 7.7, the product $V(K_t)\int h_{K_t}^{-n}\thinspace d\sigm
 
 ### 8. Equation (8.2), p. 2156
 
-With $c$ as in the stationary equation below (8.2), the [limit](GaussFlow/Normalization.lean) is $n\omega_n/c$. The numerator in the next formula for $c$ is $n\omega_n$.
+In [(8.2)](GaussFlow/Normalization.lean#L28-L39) and in the displayed formula for $\varphi h_L^{1-p}\thinspace dS_L$, the numerator $\omega_n$ should read $n\omega_n$.
 
 ### 9. Theorem 10.4, p. 2163
 
