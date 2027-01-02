@@ -55,13 +55,7 @@ For $p=1$ the curvature function of $\Lambda_1^\varphi K$ is $c/\varphi$. The cu
 
 ### 3. Definition 3.8 and Lemma 5.3, pp. 2142 and 2147
 
-For $p=0$ the weighted functional is invariant under dilations provided
-
-$$
-\int_{\mathbb S^{n-1}}\varphi^{-1}\thinspace d\sigma=n\omega_n.
-$$
-
-[Normalizing the weight](GaussFlow/Logarithmic.lean) changes only the time scale of the flow.
+For $p=0$ the weighted functional is invariant under dilations provided $\int_{\mathbb S^{n-1}}\varphi^{-1}\thinspace d\sigma=n\omega_n$. [Normalizing the weight](GaussFlow/Logarithmic.lean) changes only the time scale of the flow.
 
 ### 4. Lemma 5.3, pp. 2147–2148
 
