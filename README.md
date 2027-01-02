@@ -71,13 +71,9 @@ The functionals $\mathcal{A}_p$ and $\mathcal{A}_p^{\varphi}$ are real-valued (c
 
 ### 7. Theorem 7.6 and Lemma 7.7, p. 2153
 
-In both mixed-volume displays in the proof of Theorem 7.6, include the common factor $n$ as in
+In the proof of Theorem 7.6, the two displays for $\lim_{i\to\infty}\int h_P\thinspace dS_{\Lambda_p K_i}$ should end with $nV_1(\tilde K,P)$ and $nV_1(\Lambda_p K_\infty,P)$, respectively.
 
-$$
-\int h_P\thinspace dS_K=nV_1(K,P).
-$$
-
-In the proof of Lemma 7.7, the product $V(K_t)\int h_{K_t}^{-n}\thinspace d\sigma$ is $\mathcal A_{-n}(K_t)$ by Definition 3.8.
+In the proof of Lemma 7.7, omit the factor $n$ in $\lim_{t\to T}n\mathcal A_{-n}(K_t)$ (see Definition 3.8).
 
 ### 8. Equation (8.2), p. 2156
 
